@@ -1,0 +1,117 @@
+
+<html>
+    <head>
+        <title>Register - Trần Khánh Linh</title>
+    </head>
+    <body style="background-color:lightblue;">
+        <div style="text-align:center;">
+        <img src="images/Jackson.gif" alt="Jackson Electronics logo">
+        </div>
+    <form name="register">
+        <h2 align="center">Registration Form</h2>
+        <p align="center">Register yous Jackson Electronics product here</p>
+        <table cellpadding="5" cellspacing="0" style="margin:auto;">
+            <tr>
+                <td>First Name:</td>
+                <td> <input type="text" name="firstname"/></td>
+                <td>Last name:</td>
+                <td> <input type="text" name="lastname"/></td>
+            </tr>
+            <tr>
+                <td>Address #1:</td>
+                <td colspan="3"> <input type="text" name="address"/></td>
+            </tr>
+            <tr>
+                <td>Address #2:</td>
+                <td colspan="3"> <input type="text" name="address"/></td>
+            </tr>
+            <tr>
+                <td>City:</td>
+                <td> <input type="text" name="city"/></td>
+                <td>State: <input type="text" name="state" style="width:30px"/></td>
+                <td>Zip: <input type="text" name="zip" style='width:30px'/></td>
+            </tr>
+            <tr>
+                <td>Country:</td>
+                <td colspan="3"> <input type="text" name="country"/></td>
+        
+            <tr>
+                <td colspan="4"><hr border="3" color="black"/></td>
+            </tr>
+        
+            <tr>
+                <td>Product:</td>
+                <td colspan="3"><select name="product" id="product">
+                    <option value="1">ScanMaster</option>
+                    <option value="2">Lamp</option>
+                    <option value="3">Led</option></td>
+            </tr>
+            <tr>
+                <td>Date Purchased:</td>
+                <td><input type="text" name="datepurchased"/></td>
+            </tr>
+            <tr>
+                <td>Serial #:</td>
+                <td><input type="text" name="serial"/></td>
+            </tr>
+            <tr>
+                <td rowspan="3" align="top">Used for:</td>
+                <td> 
+                    <input type="radio" name="home" id="home" /> 
+                    <label for="home">Home</label>
+                </td>
+                <td colspan="2"> 
+                    <input type="radio" name="edu" id="edu" /> 
+                    <label for="edu">Educational Institution</label>
+                </td>
+            </tr>
+            <tr>
+                <td> 
+                    <input type="radio" name="business" id="business" /> 
+                    <label for="business">Business</label>
+                </td>
+                <td colspan=2"> 
+                    <input type="radio" name="other" id="other" /> 
+                    <label for="other">Other</label>
+                </td>
+            </tr>
+            <tr>
+                <td> 
+                    <input type="radio" name="government" id="government" /> 
+                    <label for="government">Government</label>
+                </td>
+            </tr>
+            <tr>
+                <td rowspan="2">System (check all that apply):</td>
+                <td><input type="checkbox" name="windows" id="windows" /> 
+                    <label for="windows">Windows</label>
+                </td>
+                <td><input type="checkbox" name="unix" id="unix" /> 
+                    <label for="unix">UNIX</label>
+                </td>
+            </tr>
+            <tr>
+                <td><input type="checkbox" name="mac" id="mac" /> 
+                    <label for="mac">Macintosh</label>
+                </td>
+                <td><input type="checkbox" name="otheros" id="otheros" /> 
+                    <label for="otheros">Other</label>
+                </td>
+            </tr>               
+            <tr>
+                <td colspan="4"> <hr border="3" color="black"/></td>
+            </tr>
+            <tr>
+                <td>Comments?:</td>
+                <td><textarea name="comments" rows="4" cols="50"></textarea></td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Click to register"/>
+                    <input type="reset" value="Click to cancel"/>
+                </td>
+            </tr>
+        </table>
+    </form>
+    </body>
+</html>
